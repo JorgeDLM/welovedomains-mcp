@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "net.welovedomains/welovedomains",
+  "title": "WeLoveDomains",
+  "description": "Search domains, get a ready-to-pay checkout link, and manage DNS and email from your AI.",
+  "version": "1.0.0",
+  "websiteUrl": "https://welovedomains.net/ia",
+  "repository": {
+    "url": "https://github.com/JorgeDLM/welovedomains-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://welovedomains.net/icono-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://welovedomains.net/mcp"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "welovedomains-mcp-example",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node list-tools.mjs" },
+  "dependencies": { "@modelcontextprotocol/sdk": "1.32.2" }
+}

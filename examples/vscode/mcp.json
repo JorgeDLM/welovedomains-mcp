@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "welovedomains": {
+      "type": "http",
+      "url": "https://welovedomains.net/mcp"
+    }
+  }
+}
